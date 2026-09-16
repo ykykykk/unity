@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prepare Unity Assets"
+  short_description: "Pack and prepare Unity asset files."
+  default_prompt: "Use $prepare-unity-assets to inspect these Unity texture conversion scripts."

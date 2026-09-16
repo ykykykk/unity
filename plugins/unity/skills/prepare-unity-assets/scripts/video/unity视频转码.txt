@@ -1,0 +1,1 @@
+ffmpeg -i Video1.mp4 -c:v libx264 -preset slow -crf 22 -c:a aac -b:a 128k output.mp4

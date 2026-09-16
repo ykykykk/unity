@@ -1,0 +1,21 @@
+{
+  "name": "unity",
+  "version": "0.1.0+codex.20260904020815",
+  "description": "Local Unity asset-preparation scripts for texture channel packing, particle maps, and video transcoding.",
+  "author": {
+    "name": "Local workflow library"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Unity",
+    "shortDescription": "Prepare Unity-ready texture and video assets.",
+    "longDescription": "Preserves local scripts that pack Unity texture channels, split particle maps, and document an FFmpeg transcoding command. They prepare files only and do not alter Unity project settings.",
+    "developerName": "Local workflow library",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Write",
+      "Review"
+    ],
+    "defaultPrompt": "Review the local Unity asset-preparation scripts for this texture set."
+  }
+}
